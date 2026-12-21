@@ -1,31 +1,55 @@
-# Cameron-cybersecurity-portfolio
-The work that i've done for my course 
+# Cameron Lowe | IT Support, Technical Support & Cybersecurity Portfolio
 
-### Aspiring Cybersecurity Analyst | IT & Telecommunications | Networking
+Welcome to my portfolio. This repository brings together my IT and telecommunications training, cybersecurity studies and practical technical work.
 
-🔗 [LinkedIn Profile](https://linkedin.com/in/cameron-lowe-9ab057353)  
+**Career interests:** Entry-level IT Support, Service Desk, Technical Support, IT Infrastructure and Junior Cybersecurity roles.
 
----
-
-## About Me
-
-Welcome to my cybersecurity portfolio.
-
-I am an aspiring Cybersecurity Analyst currently completing a Level 3 Cyber Security qualification with Think Employment.
-
-My background is in IT and telecommunications, where I have developed practical experience installing and configuring computer systems, troubleshooting hardware and software, diagnosing network faults and building structured cabling systems.
-
-I am particularly interested in understanding how cyber threats operate, how vulnerabilities can be identified and how organisations can protect their networks, systems and information.
-
-My current studies cover threat modelling, threat intelligence, malicious software, Open-Source Intelligence (OSINT), social engineering, vulnerability identification and secure data storage.
-
-I enjoy technology, learning new skills and challenging myself to solve technical problems. I am building this portfolio to document my development, demonstrate my practical abilities and showcase my journey into cybersecurity.
-
-**Career goal:** To begin my career as a Junior Cybersecurity Analyst or SOC Analyst, developing my skills in security monitoring, threat investigation, vulnerability identification and incident response.
+[LinkedIn profile](https://linkedin.com/in/cameron-lowe-9ab057353)
 
 ---
 
-## Technical Skills
+## About me
+
+I am building a career in IT, with a particular interest in troubleshooting, networking and cybersecurity. My background includes practical IT and telecommunications training, including installing and configuring computer systems, diagnosing hardware, software and network faults, and working with structured cabling.
+
+I have also completed a Level 3 Cyber Security qualification with Think Employment. This developed my understanding of threat modelling, threat intelligence, malware, Open-Source Intelligence (OSINT), social engineering, vulnerability identification and secure data storage.
+
+I enjoy learning how technology works, investigating problems and developing my technical skills. I am looking for an opportunity where I can support users, solve technical issues and continue learning.
+
+## Career focus
+
+I am interested in roles such as:
+
+- IT Support Technician
+- Service Desk Analyst
+- Technical Support Technician
+- Junior IT Support / Infrastructure Technician
+- IT Security Support
+- Junior Cybersecurity Analyst
+
+## Technical skills and knowledge
+
+### IT support and troubleshooting
+
+- Computer hardware and software installation and configuration
+- Hardware and software fault diagnosis
+- Basic network troubleshooting and fault diagnosis
+- Technical problem-solving
+- Technical documentation and record keeping
+- Customer service and teamwork knowledge from training
+
+### Networking and telecommunications
+
+- Networking fundamentals
+- Structured cabling and network installation
+- Cat5e cabling and RJ45 connectors
+- T568A and T568B wiring standards
+- Patch panels and network outlets
+- FTTP and FTTC
+- NTE5A/NTE5C sockets and LJUs
+- CW1308 20-pair cable and colour codes
+- Analogue and digital voice networks
+- Introductory fibre installation and basic fibre splicing
 
 ### Cybersecurity
 
@@ -37,41 +61,23 @@ I enjoy technology, learning new skills and challenging myself to solve technica
 - Social engineering awareness
 - Secure data storage principles
 - Risk assessment and security awareness
-- Lab testing
+- Practical lab testing as part of training
 
-### Networking and IT
+### Professional skills
 
-- Networking fundamentals
-- Network fault diagnosis
-- Structured cabling and network installation
-- Cat5e cabling and RJ45 connectors
-- T568A and T568B wiring standards
-- Patch panels and network outlets
-- FTTP and FTTC
-- Analogue and digital voice networks
-- Computer hardware and software installation
-- Technical troubleshooting
-
-### Professional Skills
-
+- Problem-solving and logical thinking
+- Teamwork and communication
+- Safe working practices and risk awareness
 - Technical documentation
-- Problem-solving
-- Risk awareness
-- Teamwork
-- Communication
 - Time management
-- Safe working practices
-- Creative thinking
-- Willingness to learn
+- Willingness to learn and develop
 
----
+## Education and qualifications
 
-## Education and Qualifications
+### Level 3 Cyber Security — Think Employment
+**September 2026 – November 2026 | Completed**
 
-### Level 3 Cyber Security
-**Think Employment | September 2026 – Present**
-
-Currently studying:
+Topics covered included:
 
 - Threat models
 - Threat intelligence
@@ -82,9 +88,9 @@ Currently studying:
 - Secure data storage
 - Practical lab testing
 
-### BTEC Level 2 Diploma – IT & Telecoms Professionals
+### BTEC Level 2 Diploma — IT & Telecoms Professionals
 
-Developed knowledge and practical skills in:
+Training covered:
 
 - IT troubleshooting
 - Network installation
@@ -95,28 +101,26 @@ Developed knowledge and practical skills in:
 - Safe working practices
 - Customer service and teamwork
 
-### Additional Qualifications
+### Additional qualifications
 
-- NVQ Level 2 – Railway Track Maintenance (2026)
+- NVQ Level 2 — Railway Track Maintenance (2026)
+- Functional Skills English — Level 2
+- Functional Skills Mathematics — Level 2
 - Adobe Graphic Design (2025)
 - King's Trust Digital Marketing (2025)
-- Functional Skills English – Pass
-- Functional Skills Mathematics
 
----
+## Practical IT and telecommunications training
 
-## Practical IT Experience
+The following experience comes from my technical training and practical coursework.
 
-My technical background has provided me with practical experience that is relevant to IT infrastructure and cybersecurity.
-
-### Computer Systems and Troubleshooting
+### Computer systems and troubleshooting
 
 - Installed and configured computer systems and software.
 - Diagnosed hardware and software faults.
-- Investigated and resolved network-related problems.
-- Developed an understanding of technical troubleshooting.
+- Investigated network-related problems.
+- Developed a structured approach to technical troubleshooting.
 
-### Network Installation and Cabling
+### Network installation and cabling
 
 - Built and tested Cat5e patch leads using T568A and T568B standards.
 - Installed RJ45 outlets and patch panels.
@@ -125,29 +129,23 @@ My technical background has provided me with practical experience that is releva
 - Gained introductory experience in fibre installation and basic fibre splicing.
 - Worked with analogue and digital voice networks.
 
-### Documentation and Risk Awareness
+### Documentation and safe working
 
 - Completed risk assessments.
-- Maintained accurate job documentation.
+- Maintained job documentation during practical work.
 - Followed safe systems of work.
-- Developed an understanding of the importance of procedures, accuracy and attention to detail.
+- Developed awareness of the importance of accuracy and following procedures.
 
----
+## Projects and technical work
 
-## Projects and Technical Work
+This section distinguishes completed work and training from projects that are still planned.
 
-This section documents practical work and learning activities. Completed work and planned cybersecurity labs are clearly distinguished.
+### 1. IT and network infrastructure training
+**Status: Practical training completed**
 
-### 01 – IT and Network Infrastructure
+**Overview:** Practical work with computer systems, telecommunications infrastructure and structured cabling.
 
-**Status: Practical experience completed**
-
-**Overview**
-
-Developed practical experience working with computer systems, telecommunications infrastructure and structured cabling.
-
-**Work undertaken**
-
+**Activities included:**
 - Computer system and software installation.
 - Hardware and software troubleshooting.
 - Cat5e cable construction and testing.
@@ -155,117 +153,67 @@ Developed practical experience working with computer systems, telecommunications
 - Network fault diagnosis.
 - Introduction to fibre installation and splicing.
 
-**Skills demonstrated**
+**Skills demonstrated:** Troubleshooting, network infrastructure, hardware installation, cabling standards and practical problem-solving.
 
-- Technical troubleshooting
-- Network infrastructure
-- Hardware installation
-- Cabling standards
-- Practical problem-solving
+### 2. Game design and development
+**Status: Two games completed**
 
-### 02 – Game Design and Development
+I developed two games and explored the planning and creation of digital projects.
 
-**Status: Two complete games developed**
+**Activities included:**
+- Developing game concepts.
+- Planning project requirements.
+- Creating digital assets.
+- Producing project documentation.
+- Working through the development process.
 
-**Overview**
+**Skills demonstrated:** Planning, creative thinking, problem-solving and digital project development.
 
-Developed two complete games and explored the planning and creation of digital projects.
+### 3. Website development
+**Status: Coursework completed**
 
-**Work undertaken**
+I created websites as part of my IT studies, including websites presenting information about a medical condition.
 
-- Developed game concepts.
-- Planned project requirements.
-- Created digital assets.
-- Produced project documentation.
-- Worked through the development process.
+**Skills demonstrated:** Website creation, organising information, presenting digital content and basic web development concepts.
 
-**Skills demonstrated**
+### 4. Python security log analyser
+**Status: Planned — not yet completed**
 
-- Problem-solving
-- Planning
-- Creative thinking
-- Digital technology
-- Project development
+**Objective:** Build a beginner-level Python script to examine sample authentication logs.
 
-See my LinkedIn profile for further information.
-
-### 03 – Website Development
-
- 
-
-**Overview**
-
-Created websites as part of my Information Technology studies.
-
-The projects involved presenting information through a website and developing my understanding of digital content and website design.
-
-**Skills demonstrated**
-
-- Website creation
-- Digital content organisation
-- Information presentation
-- Basic web development concepts
-
----
-
-### 05 – Python Security Log Analyser
-
-**Status: Planned**
-
-**Objective:** Develop a basic Python script to examine sample authentication logs.
-
-**Planned activities:**
-
-- Read authentication log files.
+**Planned features:**
+- Read a sample log file.
 - Identify unsuccessful login attempts.
 - Group attempts by IP address.
-- Identify repeated failed logins.
-- Generate a simple investigation report.
+- Highlight repeated failed logins.
+- Produce a simple summary report.
 
-**Skills to demonstrate:** Python fundamentals, log analysis and basic security monitoring.
+**Intended learning:** Python fundamentals, log analysis and basic security monitoring.
 
+## Tools and technologies
 
----
-
-## Tools and Technologies
-
-My current and planned learning tools include:
-
-| Tool | Purpose |
+| Tool | Learning purpose / intended use |
 |---|---|
-| Cisco Packet Tracer | Network simulation |
+| Cisco Packet Tracer | Network simulation and networking practice |
 | Python | Programming and automation |
-| Wireshark | Network traffic analysis |
+| Wireshark | Learning about network traffic analysis |
 | GitHub | Project documentation and version control |
-| Wazuh | Planned SIEM and security monitoring practice |
+| Wazuh | Planned practice with security monitoring |
 
----
+Tools listed here are learning interests and planned practice areas; listing a tool does not imply professional experience with it.
 
-## Current Learning Objectives
+## Current development goals
 
-I am continuously developing my technical knowledge and practical experience.
-
-My current priorities are:
-
-1. Complete my Level 3 Cyber Security qualification ( Complete)
-2. Strengthen my networking knowledge.
-3. Develop my Python programming abilities.
-4. Gain experience with security monitoring tools.
-5. Practise identifying and investigating security threats.
-6. Build and document practical cybersecurity projects.
-7. Improve my technical reporting and communication skills.
-
----
+1. Strengthen my IT support and troubleshooting knowledge.
+2. Continue developing networking skills.
+3. Improve my Python programming ability.
+4. Practise with security monitoring and network analysis tools.
+5. Build and document practical technical projects.
+6. Improve technical reporting and communication.
 
 ## Contact
 
-I am interested in entry-level opportunities in:
-
-- Cybersecurity
-- Security Operations (SOC)
-- IT Security Support
-- Junior Cybersecurity Analysis
-- Network Security
+I am interested in entry-level opportunities in IT Support, Service Desk, Technical Support, IT Infrastructure and Cybersecurity.
 
 **LinkedIn:** [Cameron Lowe](https://linkedin.com/in/cameron-lowe-9ab057353)
 
