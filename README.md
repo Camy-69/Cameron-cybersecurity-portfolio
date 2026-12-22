@@ -119,6 +119,13 @@ A second game project, available to play on itch.io.
 
 Created websites as part of IT studies, including websites presenting information about a medical condition. This developed basic web development, content organisation and digital presentation skills.
 
+### 5. Level 1 Digital Computing coursework
+**Status: Coursework evidence reviewed; selected work documented**
+
+My Level 1 Digital Computing archive contains evidence of introductory web development (HTML, CSS and JavaScript), a Visual Basic .NET Windows Forms game project, Microsoft Access database coursework, Excel spreadsheets, Photoshop graphics, animation and promotional media. It also includes project proposals, sketches, test logs, peer feedback and evaluations.
+
+[View the Digital Computing coursework summary](./Digital-Computing-Coursework/README.md)
+
 ### 5. Python security log analyser
 **Status: Planned — not yet completed**
 
