@@ -3,7 +3,13 @@
 **Project type:** Level 2 Final Major Project (FMP) — Game Development  
 **Engine:** Unity  
 **Project duration:** Nine weeks  
-**Status:** Coursework project completed. The recovered archive contains supporting evidence and selected scripts, but not a complete Unity project that can currently be opened and built.
+**Status:** Published playable game; recovered coursework archive contains selected project evidence and source files, but not the complete original Unity project.
+
+## Play the game
+
+**[Play DeathWolf on itch.io](https://low22002136.itch.io/deathwolf)**
+
+The published itch.io page is the best place to experience the game. The original Unity project supplied in the recovered archive is incomplete, so the playable release is linked separately rather than claiming that the recovered source folder can currently be rebuilt.
 
 ## Overview
 
@@ -34,39 +40,25 @@ The surviving coursework records the following activities:
 | Spinning platform | Code/SpinningPlatform.cs | Rotates a platform around its X axis. |
 | Teleporter | Code/Teleport.cs | Moves the player to a destination when the player enters a trigger. |
 
-These are recovered coursework scripts, not evidence of a complete, tested Unity build in this repository. They may require scene setup, component references, colliders, tags and further testing before use.
+These recovered scripts illustrate individual gameplay systems. They are not a complete copy of the published build and may require scene setup, component references, colliders, tags and further testing before reuse.
 
 ## Level planning
 
 The archive contains level map images for Levels 1, 2 and 3, plus an earlier screenshot of a level layout. These show planning and iteration of platform routes and level structure.
 
-The final evaluation specifically discusses the use of more challenging routes, moving platforms and respawn/teleporter behaviour. It also identifies possible future improvements such as checkpoints, power-ups, more obstacles, improved character assets and additional difficulty options.
+The final evaluation discusses more challenging routes, moving platforms and respawn/teleporter behaviour. It also identifies possible future improvements such as checkpoints, power-ups, more obstacles, improved character assets and additional difficulty options.
 
 ## Research and design
 
-The project archive includes research into:
-
-- Platform games and their mechanics.
-- Target audiences.
-- Theme and visual direction.
-- Audio and soundtrack ideas.
-- Game trailer examples and promotional approaches.
+The project archive includes research into platform games and their mechanics, target audiences, theme and visual direction, audio and soundtrack ideas, and game trailer examples and promotional approaches.
 
 The selected theme was a 3D platformer inspired by a superhero film. The research documents show how ideas from existing platform games informed the proposed movement, obstacles, platforms and level progression.
 
 ## Supporting deliverables
 
-The recovered archive also contains:
+The recovered archive also contains level planning images and sketches, 3D model files and related game asset files, game logo and poster artwork, main menu background artwork, HTML and CSS files for the supporting website, a gameplay trailer video, weekly reflections and a final evaluation.
 
-- Level planning images and sketches.
-- 3D model files and related game asset files.
-- Game logo and poster artwork.
-- Main menu background artwork.
-- HTML and CSS files for the supporting website.
-- A gameplay trailer video.
-- Weekly reflections and a final evaluation.
-
-The original Unity scenes and some other project files were removed before this archive was supplied, so the full game cannot be reconstructed from the available files alone.
+The original Unity scenes and some other project files were removed before this archive was supplied. The published game remains available through the itch.io link above.
 
 ## What I learned
 
@@ -76,6 +68,6 @@ The project also highlighted areas I want to improve: writing more detailed deve
 
 ## Evidence and limitations
 
-This page describes only work supported by the recovered coursework archive and final evaluation. It does not claim that all assets or code were created from scratch, that the missing Unity project is currently buildable, or that the game was professionally released.
+The itch.io page provides access to the published playable game. The recovered archive provides supporting coursework evidence and selected scripts, but it is not the complete Unity source project. This page does not claim that every asset or line of code was created from scratch or that the project was professionally released.
 
-The project uses a film-inspired theme and references third-party intellectual property. It is presented here as an educational coursework project, not an official or commercial product.
+The project uses a film-inspired theme and references third-party intellectual property. It is presented as an educational coursework project, not an official or commercial product.
