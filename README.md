@@ -94,21 +94,32 @@ The following experience comes from technical training and practical coursework.
 
 Practical work with computer systems, telecommunications infrastructure and structured cabling. Activities included computer and software installation, hardware/software troubleshooting, cable construction and testing, outlet and patch panel installation, and network fault diagnosis.
 
-### 2. DeathWolf — 3D platformer game design project
-**Status: Coursework project completed; original Unity project files are incomplete**
+### 2. DeathWolf — 3D platformer
+**Status: Published playable game; coursework evidence and selected source files recovered**
 
 A nine-week Level 2 game development project based on a superhero-film theme. I planned and developed a 3D platformer concept, designed level layouts, worked in Unity, created gameplay scripts, produced promotional artwork and built a supporting website.
 
-The surviving project evidence includes research, planning documents, level maps, selected C# scripts, 3D asset files, a game trailer and a final evaluation. The original Unity project, including some scenes and supporting files, is not fully available in the recovered archive.
+**Play the game:** https://low22002136.itch.io/deathwolf
 
-[View the DeathWolf project evidence and code](./Game-Development-Projects/DeathWolf-3D-Platformer/README.md)
+The recovered coursework archive contains research, planning documents, level maps, selected C# scripts, 3D asset files, a game trailer and a final evaluation. The original Unity project files are incomplete in the recovered archive, but the published itch.io page provides a playable release for visitors to experience.
 
-### 3. Website development
+[View the DeathWolf project documentation and recovered code](./Game-Development-Projects/DeathWolf-3D-Platformer/README.md)
+
+### 3. Path Finder Maze
+**Status: Published playable game**
+
+A second game project, available to play on itch.io.
+
+**Play the game:** https://low22002136.itch.io/path-finder-maze
+
+[View the project page and evidence](./Game-Development-Projects/Path-Finder-Maze/README.md)
+
+### 4. Website development
 **Status: Coursework completed**
 
 Created websites as part of IT studies, including websites presenting information about a medical condition. This developed basic web development, content organisation and digital presentation skills.
 
-### 4. Python security log analyser
+### 5. Python security log analyser
 **Status: Planned — not yet completed**
 
 Objective: build a beginner-level Python script to examine sample authentication logs, identify unsuccessful login attempts, group attempts by IP address and produce a simple summary report.
@@ -117,19 +128,22 @@ Objective: build a beginner-level Python script to examine sample authentication
 
 | Tool | Learning purpose / intended use |
 |---|---|
+| Unity | Game development coursework |
+| C# | Gameplay scripting in Unity |
+| HTML and CSS | Supporting game website |
 | Cisco Packet Tracer | Network simulation and networking practice |
 | Python | Programming and automation |
 | Wireshark | Learning about network traffic analysis |
 | GitHub | Project documentation and version control |
 | Wazuh | Planned practice with security monitoring |
 
-Tools listed here are learning interests and planned practice areas; listing a tool does not imply professional experience with it.
+Tools listed as learning interests or planned practice areas are not claimed as professional experience.
 
 ## Current development goals
 
 1. Strengthen IT support and troubleshooting knowledge.
 2. Continue developing networking skills.
-3. Improve Python programming ability.
+3. Improve Python and C# programming ability.
 4. Practise with security monitoring and network analysis tools.
 5. Build and document practical technical projects.
 6. Improve technical reporting and communication.
