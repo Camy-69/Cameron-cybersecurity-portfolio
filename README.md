@@ -1,27 +1,29 @@
-# Cameron Lowe | IT Support, Technical Support & Cybersecurity Portfolio
+# Cameron Lowe | IT Support, Networking & Cybersecurity Portfolio
 
 Welcome to my portfolio. This repository brings together my IT and telecommunications training, cybersecurity studies and practical technical projects.
 
-**Career interests:** Entry-level IT Support, Service Desk, Technical Support, IT Infrastructure and Junior Cybersecurity roles.
+**Career interests:** Entry-level IT Support, Service Desk, Technical Support and IT Infrastructure roles, with a long-term goal of becoming a Network Engineer.
 
 [LinkedIn profile](https://linkedin.com/in/cameron-lowe-9ab057353)
 
 ## About me
 
-I am building a career in IT, with interests in troubleshooting, networking and cybersecurity. My background includes practical IT and telecommunications training, including installing and configuring computer systems, diagnosing hardware, software and network faults, and working with structured cabling.
+I am building a career in IT, with a particular interest in computer networks, network infrastructure and technical troubleshooting. My practical IT and telecommunications training has given me experience with installing and configuring computer systems, diagnosing hardware, software and network faults, and working with structured cabling.
 
-I completed a Level 3 Cyber Security qualification with Think Employment in November 2026. Topics included threat modelling, threat intelligence, malware, OSINT, social engineering, vulnerability identification and secure data storage.
+My long-term career goal is to become a **Network Engineer**, helping to design, install, maintain and troubleshoot reliable business networks. I want to continue developing my knowledge of networking, routing, switching, network security and infrastructure so that I can progress towards this role.
 
-I enjoy learning how technology works, investigating problems and developing my technical skills. I am looking for an opportunity where I can support users, solve technical issues and continue learning.
+I have also completed a Level 3 Cyber Security qualification with Think Employment in November 2026. This has helped me understand areas such as threat modelling, threat intelligence, malware, OSINT, social engineering, vulnerability identification and secure data storage. I see cybersecurity as valuable knowledge that supports good network engineering and secure IT infrastructure, rather than my main career destination.
+
+I enjoy learning how technology works, investigating problems and developing my technical skills. I am looking for an entry-level opportunity where I can support users, solve technical issues and build the experience needed for a future career in network engineering.
 
 ## Career focus
 
 - IT Support Technician
 - Service Desk Analyst
 - Technical Support Technician
-- Junior IT Support / Infrastructure Technician
-- IT Security Support
-- Junior Cybersecurity Analyst
+- Junior Network Technician
+- IT Infrastructure Technician
+- Long-term goal: Network Engineer
 
 ## Technical skills and knowledge
 
@@ -133,14 +135,14 @@ A second game project, available to play on itch.io.
 
 Created websites as part of IT studies, including websites presenting information about a medical condition. This developed basic web development, content organisation and digital presentation skills.
 
-### 5. Level 1 Digital Computing coursework
+### 7. Level 1 Digital Computing coursework
 **Status: Coursework evidence reviewed; selected work documented**
 
 My Level 1 Digital Computing archive contains evidence of introductory web development (HTML, CSS and JavaScript), a Visual Basic .NET Windows Forms game project, Microsoft Access database coursework, Excel spreadsheets, Photoshop graphics, animation and promotional media. It also includes project proposals, sketches, test logs, peer feedback and evaluations.
 
 [View the Digital Computing coursework summary](./Digital-Computing-Coursework/README.md)
 
-### 7. Python security log analyser
+### 8. Python security log analyser
 **Status: Planned — not yet completed**
 
 Objective: build a beginner-level Python script to examine sample authentication logs, identify unsuccessful login attempts, group attempts by IP address and produce a simple summary report.
@@ -163,14 +165,14 @@ Tools listed as learning interests or planned practice areas are not claimed as 
 ## Current development goals
 
 1. Strengthen IT support and troubleshooting knowledge.
-2. Continue developing networking skills.
-3. Improve Python and C# programming ability.
-4. Practise with security monitoring and network analysis tools.
-5. Build and document practical technical projects.
+2. Develop networking knowledge, including routing, switching and network infrastructure.
+3. Build practical experience with network configuration and fault diagnosis.
+4. Improve Python and C# programming ability.
+5. Continue learning cybersecurity so I can help maintain secure networks.
 6. Improve technical reporting and communication.
 
 ## Contact
 
-I am interested in entry-level opportunities in IT Support, Service Desk, Technical Support, IT Infrastructure and Cybersecurity.
+I am interested in entry-level opportunities in IT Support, Service Desk, Technical Support, Network Support and IT Infrastructure, with the long-term aim of progressing into Network Engineering.
 
 **LinkedIn:** [Cameron Lowe](https://linkedin.com/in/cameron-lowe-9ab057353)
