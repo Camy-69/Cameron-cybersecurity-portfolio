@@ -72,10 +72,16 @@ Training covered IT troubleshooting, network installation, structured cabling, B
 
 ### Additional qualifications
 - NVQ Level 2 — Railway Track Maintenance (2026)
-- Functional Skills English — Level 2
-- Functional Skills Mathematics — Level 2
-- Adobe Graphic Design (2025)
-- King's Trust Digital Marketing (2025)
+- Pearson Edexcel Functional Skills Qualification — English Level 2 (June 2026)
+- Adobe — Design Fundamentals with AI (Coursera, October 2025)
+- King's Trust — Get Ready for a Career in Digital Marketing (August–September 2025)
+- UAL Level 2 Diploma — Creative Media Production & Technology (Merit, August 2025)
+- UAL Level 1 Diploma — Art, Design & Media (Merit, August 2024)
+- City & Guilds Level 1 Certificate — Construction Skills (September 2023)
+- GQA Entry Level Award — Personal, Employability, Achievement and Reflection for Learning (Merit, 2023)
+- GQA Level 1 Award — Personal, Employability, Achievement and Reflection for Learning (Pass, 2024)
+
+[View certificates and qualification evidence](./Certificates/README.md)
 
 ## Practical IT and telecommunications training
 
