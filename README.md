@@ -94,7 +94,21 @@ The following experience comes from technical training and practical coursework.
 
 Practical work with computer systems, telecommunications infrastructure and structured cabling. Activities included computer and software installation, hardware/software troubleshooting, cable construction and testing, outlet and patch panel installation, and network fault diagnosis.
 
-### 2. DeathWolf — 3D platformer
+### 2. Cyber security coursework
+**Status: Level 3 coursework completed**
+
+Six units of coursework covered cyber security foundations, threat intelligence, OSINT, threat modelling, malware, social engineering, security testing, vulnerability management, controls, incident response, legislation, standards, ethics and professional development.
+
+[View the cyber security coursework evidence](./Cybersecurity-Coursework/README.md)
+
+### 3. IT and telecommunications coursework
+**Status: Practical training and assessment evidence**
+
+Coursework and practical evidence covers structured cabling, network installation, LAN/IQ100 cable testing, fault diagnosis, fibre preparation and fusion splicing, fibre testing, health and safety, technical advice and customer handover.
+
+[View the telecommunications coursework evidence](./Telecommunications-Coursework/README.md)
+
+### 4. DeathWolf — 3D platformer
 **Status: Published playable game; coursework evidence and selected source files recovered**
 
 A nine-week Level 2 game development project based on a superhero-film theme. I planned and developed a 3D platformer concept, designed level layouts, worked in Unity, created gameplay scripts, produced promotional artwork and built a supporting website.
@@ -105,7 +119,7 @@ The recovered coursework archive contains research, planning documents, level ma
 
 [View the DeathWolf project documentation and recovered code](./Game-Development-Projects/DeathWolf-3D-Platformer/README.md)
 
-### 3. Path Finder Maze
+### 5. Path Finder Maze
 **Status: Published playable game**
 
 A second game project, available to play on itch.io.
@@ -114,7 +128,7 @@ A second game project, available to play on itch.io.
 
 [View the project page and evidence](./Game-Development-Projects/Path-Finder-Maze/README.md)
 
-### 4. Website development
+### 6. Website development
 **Status: Coursework completed**
 
 Created websites as part of IT studies, including websites presenting information about a medical condition. This developed basic web development, content organisation and digital presentation skills.
@@ -126,7 +140,7 @@ My Level 1 Digital Computing archive contains evidence of introductory web devel
 
 [View the Digital Computing coursework summary](./Digital-Computing-Coursework/README.md)
 
-### 5. Python security log analyser
+### 7. Python security log analyser
 **Status: Planned — not yet completed**
 
 Objective: build a beginner-level Python script to examine sample authentication logs, identify unsuccessful login attempts, group attempts by IP address and produce a simple summary report.
